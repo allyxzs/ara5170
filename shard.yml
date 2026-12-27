@@ -1,0 +1,10 @@
+name: ara5170
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Mods & Communities Planner — Local mods & communities planner with goals, tasks, deadlines and on-device reminders (ARA 5170, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5170:
+    main: src/main.cr
